@@ -1,0 +1,4 @@
+#header .logo, #header nav { color: #2e2f42; }
+#header nav { font-weight: 500; line-height: 1.5; letter-spacing: 0.02em; }
+#header address { font-style: normal; line-height: 1.5; letter-spacing: 0.02em; }
+#header a:hover, #header a:focus { color: #404bbf; }
