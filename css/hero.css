@@ -1,4 +1,4 @@
-#hero { background-color: #2e2f42; }
+.hero { background-color: #2e2f42; }
 .hero-title { color: #fff; font-size: 56px; line-height: 1.07; letter-spacing: 0.02em; text-align: center; }
 .hero-button { color: #fff; background-color: #4d5ae5; font-weight: 500; line-height: 1.5; letter-spacing: 0.04em; cursor: pointer; }
 .hero-button:hover, .hero-button:focus { background-color: #404bbf; }
